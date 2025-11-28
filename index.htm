@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>可愛風 GIT 教學小天地</title>
+
+<style>
+    body {
+        font-family: "Microsoft JhengHei", sans-serif;
+        background: #ffeaf5;
+        margin: 0;
+        padding: 0;
+    }
+
+    header {
+        background: #ff99c8;
+        padding: 20px;
+        text-align: center;
+        color: white;
+        font-size: 32px;
+        font-weight: bold;
+        letter-spacing: 3px;
+    }
+
+    .container {
+        width: 90%;
+        max-width: 900px;
+        margin: 20px auto;
+    }
+
+    .card {
+        background: white;
+        border-radius: 15px;
+        padding: 20px;
+        margin-bottom: 20px;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+        transition: 0.3s;
+        cursor: pointer;
+    }
+
+    .card:hover {
+        transform: scale(1.02);
+    }
+
+    .title {
+        font-size: 24px;
+        color: #ff5c8a;
+        margin-bottom: 10px;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .content {
+        display: none;
+        margin-top: 10px;
+        line-height: 1.8;
+    }
+
+    code {
+        background: #ffe0f0;
+        padding: 4px 6px;
+        border-radius: 6px;
+        color: #c2185b;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+        margin-top: 40px;
+        color: #777;
+    }
+
+    .download {
+        display: inline-block;
+        padding: 10px 20px;
+        background: #ff6fa8;
+        color: white;
+        border-radius: 10px;
+        text-decoration: none;
+        margin-top: 10px;
+        font-size: 18px;
+    }
+
+    .download:hover {
+        background: #ff4f95;
+    }
+</style>
+
+<script>
+    function toggleContent(id) {
+        const content = document.getElementById(id);
+        content.style.display = content.style.display === "block" ? "none" : "block";
+    }
+</script>
+</head>
+
+<body>
+
+<header>
+    🌸 可愛風 GIT 學習小天地 🌸
+</header>
+
+<div class="container">
+
+    <div class="card" onclick="toggleContent('add')">
+        <div class="title">
+            <span>➕ git add</span>
+        </div>
+        <div id="add" class="content">
+            將檔案加入暫存區。<br>
+            <code>git add .</code><br>
+            <code>git add filename</code>
+        </div>
+    </div>
+
+    <div class="card" onclick="toggleContent('commit')">
+        <div class="title">
+            <span>📝 git commit</span>
+        </div>
+        <div id="commit" class="content">
+            提交暫存區內容，建立版本紀錄。<br>
+            <code>git commit -m "message"</code>
+        </div>
+    </div>
+
+    <div class="card" onclick="toggleContent('push')">
+        <div class="title">
+            <span>🚀 git push</span>
+        </div>
+        <div id="push" class="content">
+            將提交推送到遠端。<br>
+            <code>git push origin main</code>
+        </div>
+    </div>
+
+    <div class="card" onclick="toggleContent('pull')">
+        <div class="title">
+            <span>⬇️ git pull</span>
+        </div>
+        <div id="pull" class="content">
+            取得遠端更新並合併。<br>
+            <code>git pull</code>
+        </div>
+    </div>
+
+    <div class="card" onclick="toggleContent('revert')">
+        <div class="title">
+            <span>⏪ git revert</span>
+        </div>
+        <div id="revert" class="content">
+            建立新的提交來回復之前的版本，不會破壞歷史。<br>
+            <code>git revert commitID</code>
+        </div>
+    </div>
+
+    <div class="card" onclick="toggleContent('checkout')">
+        <div class="title">
+            <span>🔀 git checkout</span>
+        </div>
+        <div id="checkout" class="content">
+            切換分支或回到某版本。<br>
+            <code>git checkout branch-name</code>
+        </div>
+    </div>
+
+    <div class="card" onclick="toggleContent('merge')">
+        <div class="title">
+            <span>🤝 git merge</span>
+        </div>
+        <div id="merge" class="content">
+            合併另一個分支到目前分支。<br>
+            <code>git merge branch-name</code>
+        </div>
+    </div>
+
+    <div style="text-align:center; margin-top:30px;">
+        <a class="download" href="data:text/html;charset=utf-8,<!DOCTYPE html>你的HTML內容..." download="git-tutorial.html">
+            下載這個網頁語法
+        </a>
+        <p style="color:#555;">（下載後即可離線使用）</p>
+    </div>
+
+</div>
+
+<footer>
+    🌼 Happy Coding with Git! 🌼
+</footer>
+
+</body>
+</html>
